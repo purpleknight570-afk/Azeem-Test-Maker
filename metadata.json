@@ -1,0 +1,6 @@
+{
+  "name": "Azeem Test Maker",
+  "description": "Tell your syllabus to AI and generate a full interactive exam with MCQs, Fill-in-the-Blanks, True/False, and Short Answer questions with instant percentage grading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
